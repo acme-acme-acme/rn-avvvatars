@@ -1,6 +1,7 @@
 import * as React from 'react';
-import { ViewProps, TextProps, ViewStyle, TextStyle } from 'react-native';
-declare type Style = 'character' | 'shape';
+import { ViewStyle, ViewProps, TextStyle, TextProps } from 'react-native';
+
+type Style = 'character' | 'shape';
 interface Params {
     displayValue?: string;
     value: string;
@@ -18,5 +19,6 @@ interface Params {
     textColors?: string[];
     shapeColors?: string[];
 }
-export default function Avvvatars({ wrapperStyle, wrapperProps, textStyle, textProps, style, displayValue, value, radius, size, border, borderSize, borderColor, backgroundColors, textColors, shapeColors }: Params): React.JSX.Element;
-export {};
+declare function Avvvatars({ wrapperStyle, wrapperProps, textStyle, textProps, style, displayValue, value, radius, size, border, borderSize, borderColor, backgroundColors, textColors, shapeColors }: Params): React.JSX.Element;
+
+export { Avvvatars as default };
